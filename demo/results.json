@@ -1,0 +1,137 @@
+{
+  "metrics": [
+    [
+      "Sentence pairs",
+      "8",
+      "Synthetic English reference pairs"
+    ],
+    [
+      "Token F1",
+      "90.5%",
+      "Unigram overlap"
+    ],
+    [
+      "Exact matches",
+      "4",
+      "Reference equality"
+    ],
+    [
+      "Evaluation",
+      "Lexical only",
+      "No translation model"
+    ]
+  ],
+  "chart": [
+    "Per-sentence token F1 (%)",
+    "Exact target",
+    "Candidate"
+  ],
+  "points": [
+    [
+      "1",
+      100,
+      100.0
+    ],
+    [
+      "2",
+      100,
+      100.0
+    ],
+    [
+      "3",
+      100,
+      88.8888888888889
+    ],
+    [
+      "4",
+      100,
+      100.0
+    ],
+    [
+      "5",
+      100,
+      80.00000000000001
+    ],
+    [
+      "6",
+      100,
+      100.0
+    ],
+    [
+      "7",
+      100,
+      75.0
+    ],
+    [
+      "8",
+      100,
+      80.00000000000001
+    ]
+  ],
+  "columns": [
+    "ID",
+    "Reference",
+    "Candidate",
+    "Token F1",
+    "Status"
+  ],
+  "rows": [
+    [
+      1,
+      "the train arrives at noon",
+      "the train arrives at noon",
+      "100.0%",
+      "Exact"
+    ],
+    [
+      2,
+      "please close the door",
+      "please close the door",
+      "100.0%",
+      "Exact"
+    ],
+    [
+      3,
+      "we need clean water today",
+      "we need water today",
+      "88.9%",
+      "Review"
+    ],
+    [
+      4,
+      "the meeting starts tomorrow",
+      "the meeting starts tomorrow",
+      "100.0%",
+      "Exact"
+    ],
+    [
+      5,
+      "the weather is warm today",
+      "the weather is hot today",
+      "80.0%",
+      "Review"
+    ],
+    [
+      6,
+      "your order is ready",
+      "your order is ready",
+      "100.0%",
+      "Exact"
+    ],
+    [
+      7,
+      "the report is accurate",
+      "the report is correct",
+      "75.0%",
+      "Review"
+    ],
+    [
+      8,
+      "turn left at the station",
+      "turn right at the station",
+      "80.0%",
+      "Review"
+    ]
+  ],
+  "note": "Reference/candidate evaluation fixture; not multilingual model inference, BLEU or sacreBLEU. Word overlap can miss semantic contradictions."
+}
